@@ -1,0 +1,42 @@
+supplier_name,category,region,risk_score,price_index,contract_end_date,notes
+Northwind Components,Electronics,APAC,8.2,112.5,2027-01-15,Single-source for connectors; flagged for backup sourcing
+Vertex Materials,Raw Materials,EMEA,4.1,98.3,2026-06-30,Long-term partner since 2014
+Coral Bay Logistics,Logistics,APAC,6.7,104.0,2026-11-01,Delayed shipments twice in Q3
+Ashford Industrial,Machinery,North America,3.5,101.2,2028-03-20,Preferred vendor, strong SLA compliance
+Rinko Electronics,Electronics,APAC,9.1,118.7,2026-05-10,High risk due to regional instability
+Blue Harbor Textiles,Textiles,South America,5.0,95.5,,Contract end date not yet finalized
+Delta Fasteners,Machinery,EMEA,2.8,99.0,2027-09-12,Reliable, low risk
+Orion Semiconductors,Electronics,APAC,7.5,120.1,2026-07-22,Price volatility tied to chip shortage
+Meridian Packaging,Packaging,North America,3.9,97.8,2026-12-31,Renewal under negotiation
+Silverline Chemicals,Raw Materials,EMEA,6.2,103.4,2027-02-28,Environmental compliance review pending
+Tatsu Robotics,Electronics,APAC,8.8,125.0,2026-04-18,Critical supplier for Abi hardware integration tests
+Granite Freight,Logistics,North America,4.4,100.5,2027-06-01,Backup carrier available
+Prairie Agro Supplies,Raw Materials,North America,3.1,94.2,2028-01-01,Stable, multi-year contract
+Oceanic Fisheries Co,Food & Beverage,South America,5.6,99.9,2026-08-15,Seasonal supply risk
+Nimbus Cloud Hardware,Electronics,North America,7.0,115.3,2026-10-05,Dependent on single data center region
+Falcon Precision Tools,Machinery,EMEA,2.5,98.7,2027-11-11,Top-rated quality scores
+Zenith Apparel Group,Textiles,APAC,4.8,93.0,2026-09-09,No major issues reported
+Crescent Energy Parts,Electronics,EMEA,6.9,108.2,,Missing contract end date - under legal review
+Harbor Point Steel,Raw Materials,North America,5.3,102.0,2027-04-04,Price index rising due to tariffs
+Lotus Pharma Packaging,Packaging,APAC,3.3,96.4,2026-06-15,Regulatory certified
+Atlas Circuit Boards,Electronics,APAC,8.5,122.4,2026-03-01,Contract expiring soon, renewal not started
+Windmere Freight Lines,Logistics,EMEA,4.6,99.3,2027-08-20,Consistent on-time delivery
+Copperline Metals,Raw Materials,South America,6.4,105.6,2026-12-01,Price negotiations ongoing
+Stellar Plastics,Packaging,North America,3.7,97.1,2028-02-14,Low risk, long relationship
+Jade Garden Textiles,Textiles,APAC,5.5,94.8,2026-07-07,Minor quality complaints last quarter
+Redwood Timber Co,Raw Materials,North America,4.0,96.0,2027-10-10,Sustainably certified
+Pinnacle Avionics,Machinery,EMEA,7.8,130.0,2026-05-25,High complexity, limited alternative suppliers
+Marlin Seafood Exports,Food & Beverage,South America,5.9,98.0,2026-11-20,Weather-dependent supply
+Crystal Clear Glassworks,Packaging,EMEA,3.0,95.3,2027-07-01,Stable pricing
+Vanguard Microchips,Electronics,APAC,9.3,128.9,2026-02-14,Highest risk score in dataset, geopolitical exposure
+Horizon Wind Components,Machinery,North America,4.3,100.0,2027-12-25,Growing demand, capacity constraints noted
+Sapphire Dye Works,Textiles,South America,5.2,92.5,2026-08-30,No contract end date on file,
+Clearwater Filtration,Raw Materials,North America,3.4,97.6,2028-04-04,Reliable supplier, minor price increase
+Falcon Eye Optics,Electronics,EMEA,6.6,109.8,2026-09-15,Supply chain diversification in progress
+Bamboo Grove Textiles,Textiles,APAC,4.5,91.0,2027-03-03,Eco-friendly certification
+Ironclad Fasteners,Machinery,North America,2.9,98.4,2027-05-05,Excellent quality record
+Pacific Rim Logistics,Logistics,APAC,6.1,103.9,2026-10-18,Port congestion risk flagged
+Emerald Valley Foods,Food & Beverage,North America,4.7,96.7,2026-12-12,Seasonal contract renewal
+Quantum Circuit Labs,Electronics,North America,7.2,117.0,2026-06-06,Backup supplier identified
+Alpine Steel Works,Raw Materials,EMEA,5.1,101.5,2027-01-30,Stable, no issues
+Driftwood Packaging Co,Packaging,South America,3.6,94.0,2026-07-19,Price locked for current term

@@ -1,0 +1,1 @@
+"""Procurement Insight Assistant package."""
